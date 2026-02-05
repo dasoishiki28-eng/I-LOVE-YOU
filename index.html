@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BIG LOVE 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial Black', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ff4e50, #f9d423);
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.active { display: flex; }
+
+.big-text {
+  font-size: 9vw;
+  font-weight: 900;
+  text-transform: uppercase;
+  max-width: 95%;
+  line-height: 1.15;
+}
+
+.paragraph {
+  font-size: 5.3vw;
+  font-weight: 800;
+  max-width: 95%;
+  line-height: 1.45;
+  margin-top: 15px;
+}
+
+button {
+  font-size: 5vw;
+  padding: 18px 35px;
+  border-radius: 60px;
+  border: none;
+  background: #ff0055;
+  color: white;
+  font-weight: 900;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.envelopes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.env {
+  font-size: 18vw;
+  cursor: pointer;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+
+/* Sparkles */
+.sparkle {
+  position: fixed;
+  color: white;
+  font-size: 18px;
+  animation: fall 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10px); opacity: 1; }
+  to { transform: translateY(100vh); opacity: 0; }
+}
+
+/* Heart pop */
+.heart {
+  position: fixed;
+  font-size: 24px;
+  pointer-events: none;
+  animation: pop 1s ease-out forwards;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(2.6) translateY(-45px); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Click Sound -->
+<audio id="clickSound">
+<source src="https://www.soundjay.com/buttons/sounds/button-16.mp3">
+</audio>
+
+<!-- PAGE 1 — BIG ENVELOPES -->
+<div class="page active" id="page1">
+  <h1 class="big-text">PICK A RED ENVELOPE 💌</h1>
+
+  <div class="envelopes">
+    <div class="env" onclick="openPage(2)">💌</div>
+    <div class="env" onclick="openPage(3)">💌</div>
+    <div class="env" onclick="openPage(4)">💌</div>
+    <div class="env" onclick="openPage(5)">💌</div>
+    <div class="env" onclick="openPage(6)">💌</div>
+    <div class="env" onclick="openPage(7)">💌</div>
+  </div>
+</div>
+
+<!-- PAGE 2 — BEAR -->
+<div class="page" id="page2">
+  <h1 class="big-text">🐻</h1>
+  <button onclick="showText('text2')">CLICK HERE 💖</button>
+
+  <p class="paragraph" id="text2" style="display:none;">
+I LOVE YOU MORE THAN WORDS CAN EVER EXPLAIN.  
+YOU MAKE MY HEART FEEL SAFE, WARM AND HAPPY 🥺💗  
+YOU ARE MY COMFORT, MY FAVORITE PERSON, MY EVERYTHING.
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 2 — DOG -->
+<div class="page" id="page3">
+  <h1 class="big-text">🐶</h1>
+  <button onclick="showText('text3')">CLICK HERE 💞</button>
+
+  <p class="paragraph" id="text3" style="display:none;">
+I LOVE YOU SOOOO MUCH 😌💗  
+YOU'RE MY FAVORITE PERSON, MY COMFORT HUMAN  
+AND MY CUTEST ADDICTION 💞✨
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 2 — CAT -->
+<div class="page" id="page4">
+  <h1 class="big-text">🐱</h1>
+  <button onclick="showText('text4')">CLICK HERE 💖</button>
+
+  <p class="paragraph" id="text4" style="display:none;">
+BABE, EVERY DAY WITH YOU IS VALENTINE'S DAY 💖  
+YOU'RE THE LOVE OF MY LIFE.  
+WILL YOU MARRY ME? 🥺💍
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 2 — DUCK -->
+<div class="page" id="page5">
+  <h1 class="big-text">🦆</h1>
+  <button onclick="showText('text5')">CLICK HERE 💔</button>
+
+  <p class="paragraph" id="text5" style="display:none;">
+BABY, I’M SO SORRY FOR HURTING YOU 😔  
+PLEASE GIVE ME ANOTHER CHANCE  
+I LOVE YOU BABU 🙃👉🏻👈🏻
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 2 — SUNFLOWER -->
+<div class="page" id="page6">
+  <h1 class="big-text">🌻</h1>
+  <button onclick="showText('text6')">CLICK HERE 💛</button>
+
+  <p class="paragraph" id="text6" style="display:none;">
+BABYY I WANT TO GROW OLD WITH YOU 💛  
+LET’S BUILD A LIFE TOGETHER  
+WILL YOU MARRY ME BUBUN? 🥺💍
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 2 — MOON -->
+<div class="page" id="page7">
+  <h1 class="big-text">🌙</h1>
+  <button onclick="showText('text7')">CLICK HERE 🤍</button>
+
+  <p class="paragraph" id="text7" style="display:none;">
+NEEL I LOVE YOU SOOOOO MUCH 😭🤍  
+YOU ARE MY WORLD, MY OXYGEN, MY EVERYTHING 🧿  
+MWAAAH 💋💞
+  </p>
+
+  <button onclick="openPage(8)">NEXT ➤</button>
+</div>
+
+<!-- PAGE 3 — FINAL PROPOSAL -->
+<div class="page" id="page8">
+  <h1 class="big-text">🤍🐻</h1>
+
+  <p class="paragraph">
+WILL YOU BE MY HAPPINESS? 💖  
+MY VALENTINE? 💌  
+MY WORLD & UNIVERSE? 🌍  
+MY BABIES' FATHER? 👶  
+MY PARENTS' DAMAAD? 🥺🧿
+  </p>
+
+  <button onclick="alert('YAAY 💖 I KNEW IT')">YES</button>
+  <button onclick="alert('OFC 😍')">OFC</button>
+  <button onclick="alert('FOREVER 💞')">I WAS, I AM, I WILL BE</button>
+  <button onclick="alert('ALL 😭❤️')">ALL</button>
+</div>
+
+<script>
+function openPage(n) {
+  document.getElementById("clickSound").play();
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + n).classList.add("active");
+}
+
+function showText(id) {
+  document.getElementById("clickSound").play();
+  document.getElementById(id).style.display = "block";
+}
+
+// Sparkles rain
+setInterval(() => {
+  let s = document.createElement("div");
+  s.className = "sparkle";
+  s.innerText = "✨";
+  s.style.left = Math.random() * 100 + "vw";
+  s.style.top = "-10px";
+  document.body.appendChild(s);
+  setTimeout(() => s.remove(), 4000);
+}, 180);
+
+// Heart explosions
+document.addEventListener("click", function(e) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = ["💖","💞","💕","💗","❤️","💓"][Math.floor(Math.random()*6)];
+  heart.style.left = e.clientX + "px";
+  heart.style.top = e.clientY + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 1000);
+});
+</script>
+
+</body>
+</html>
